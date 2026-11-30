@@ -1,8 +1,8 @@
 # 🏋️ Gym Management System
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D084&center=true&vCenter=true&width=600&lines=Welcome+to+Team+A;Gym+Management+System;Learning+Together+%7C+Building+Together;Turning+Requirements+into+Solutions;Collaboration+%7C+Innovation+%7C+Growth](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=00D084\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+Team+A;Gym+Management+System;Learning+Together+%7C+Building+Together;Turning+Requirements+into+Solutions;Collaboration+%7C+Innovation+%7C+Growth)" alt="Team A Animated Introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D084&center=true&vCenter=true&width=600&lines=Welcome+to+Team+A;Gym+Management+System;Learning+Together+%7C+Building+Together;Turning+Requirements+into+Solutions;Collaboration+%7C+Innovation+%7C+Growth" alt="Team A Animated Introduction" />
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Team-Team%20A-00D084?style=for-the-badge](https://img.shields.io/badge/Team-Team%20A-00D084?style=for-the-badge)" alt="Team A" />
