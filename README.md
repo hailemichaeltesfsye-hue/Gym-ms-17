@@ -2,10 +2,9 @@
 
 ## Group Member
 
-1.Redeat Begashaw
--GitHub:redi07
+1.Redeat Begashaw -GitHub:redi07
 
-# 🏋️ Gym Management System
+# Gym Management System
 
 Welcome to the **Gym Management System** project repository.
 
