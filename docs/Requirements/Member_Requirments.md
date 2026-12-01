@@ -162,7 +162,7 @@ The system shall store the following payment details:
 
 - NFR-M01: The system shall display member information within 3 seconds under normal operating conditions.
 - NFR-M02: The system shall process member login requests within 3 seconds.
-- NFR-M03: The system shall display membership plans and payment history without unnecessary delays.
+- NFR-M03: The system shall display membership plans and payment history within 3 seconds under normal operating system. 
 
 ### 6.2 Security Requirements
 
@@ -326,6 +326,7 @@ The system shall store the following payment details:
 - The member is logged in.
 - The member has an existing membership record.
 - Renewal options are available.
+- Each payment record shall include the payment method. 
 
 **Main Flow:**
 1. The member opens the membership renewal page.
@@ -410,11 +411,11 @@ The following business rules define the conditions and policies that the Gym Mem
 - BR-M04: Only registered members with valid login credentials shall access member-only functions.
 - BR-M05: Members shall only be allowed to view and update their own permitted personal information.
 - BR-M06: Each member shall have access only to their own membership information.
-- BR-M07: Membership status shall be determined according to the membership expiration date and applicable membership conditions.
-- - BR-M08: The system shall update a member's membership expiration date only after successful payment confirmation for the renewal.
+- BR-M07: The system shall determine membership status based on the membership start date, and payment confirmation. 
+- BR-M08: The system shall update a member's membership expiration date only after successful payment confirmation for the renewal.
 - BR-M09: Each payment record shall be associated with a valid member.
 - BR-M10: Members shall only be allowed to view their own payment history.
-- BR-M11: Payment records shall be maintained accurately and shall not be modified by unauthorized members.
+- BR-M11: Only authorized gym staff shall be allowed to modify payment records.
 - BR-M12: The system shall display only membership plans that are available for selection.
 
 ### 8.2 Requirements Traceability Matrix
