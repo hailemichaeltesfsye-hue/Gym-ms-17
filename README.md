@@ -46,7 +46,7 @@ This project is a collaborative effort by six Software Engineering students from
 | 2 | Hanamariam Tarekegn | [@hanaidar277-rgb](https://github.com/hanaidar277-rgb) |
 | 3 | Yonas Fetene | [@yoniy0941-web](https://github.com/yoniy0941-web) |
 | 4 | Eyuab Mekonnen | [@flashlinkx](https://github.com/flashlinkx) |
-| 5 | Rediet Begashaw | GitHub profile to be added |
+| 5 | Rediet Begashaw | [@redi07-bot](https://github.com/redi07-bot) |
 | 6 | Hailemichael Tesfaye | [@hailemichaeltesfsye-hue](https://github.com/hailemichaeltesfsye-hue) |
 
 ##  Tools and Technologies
