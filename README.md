@@ -1,82 +1,85 @@
-# Gym Managment System
+# 🏋️ Gym Management System
 
-## Group Member
+Welcome to the **Gym Management System** project repository!
 
-1.Redeat Begashaw -GitHub:redi07
-
-# Gym Management System
-
-Welcome to the **Gym Management System** project repository.
-
-This project is developed by **Team A** as part of the **Software Engineering Tools and Practice (SEng5331)** course at **Wollo University**. It focuses on identifying, organizing, and documenting the requirements of a system designed to support the day-to-day operations of a gym.
+This project is developed by **Team A** as part of the **Software Engineering Tools and Practice (SEng5331)** course at **Wollo University**. Our project focuses on identifying, organizing, and documenting the requirements of a system designed to support the daily operations of a gym.
 
 ## About the Project
 
-A gym involves different users, each with specific responsibilities and needs. Administrators oversee gym operations, cashiers manage payment-related activities, trainers support members, and members access the services provided by the gym.
+A gym has different users, and each user has specific responsibilities and needs. The Gym Management System is designed around five main user roles:
 
-The purpose of this project is to identify these user roles and document their respective requirements in a clear and organized manner.
+- **Admin** — Responsible for managing the system and overseeing gym operations.
+- **Cashier** — Handles payment-related activities.
+- **Member** — Accesses gym services and membership-related activities.
+- **Receptionist** — Handles receptionist-related activities and front-desk responsibilities.
+- **Trainer** — Supports members with training-related activities.
 
-This repository serves as a central place for our team to maintain project documentation, share contributions, and keep track of our work throughout the course.
+The purpose of this project is to identify these user roles and document their respective requirements in a clear and organized way.
+
+We use this repository as our shared workspace to organize project documents, contribute as a team, and keep track of our progress throughout the course.
 
 ## Project Objectives
 
-The main objectives of this project are to:
+Through this project, we aim to:
 
 - Identify the key requirements of a Gym Management System.
 - Understand the different user roles and their responsibilities.
 - Gather and organize functional requirements for each user role.
-- Maintain clear, consistent, and well-structured project documentation.
+- Document non-functional requirements and use cases.
+- Maintain clear, consistent, and well-structured documentation.
 - Collaborate effectively using GitHub and version control.
 - Apply the software engineering practices learned throughout the course.
 
 ## Project Documentation
 
-The project requirements are organized into separate Markdown documents based on the system's user roles.
+The requirements documentation is organized into separate Markdown files based on the five user roles.
 
-| User Role | Requirements Document                                             |
-| --------- | ----------------------------------------------------------------- |
-| Admin     | [Admin Requirements](docs/Requirements/Admin_requirements.md)     |
-| Cashier   | [Cashier Requirements](docs/Requirements/Cashier_Requirements.md) |
-| Member    | [Member Requirements](docs/Requirements/Member_Requirments.md)    |
-| Trainer   | [Trainer Requirements](docs/Requirements/Trainer_Requirements.md) |
+| User Role | Requirements Document |
+|---|---|
+| Admin | [Admin Requirements](docs/Requirements/Admin_requirements.md) |
+| Cashier | [Cashier Requirements](docs/Requirements/Cashier_Requirements.md) |
+| Member | [Member Requirements](docs/Requirements/Member_Requirments.md) |
+| Receptionist | [Receptionist Requirements](docs/Requirements/Receptionist_requirements.md) |
+| Trainer | [Trainer Requirements](docs/Requirements/Trainer_Requirements.md) |
 
-Each document provides the requirements associated with its respective user role.
+Each document contains requirements and related system details for its respective user role.
 
 ## Project Team — Team A
 
 This project is a collaborative effort by six Software Engineering students from Wollo University.
 
-| No. | Team Member          | GitHub Profile                                                         |
-| --: | -------------------- | ---------------------------------------------------------------------- |
-|   1 | Betelhem Kassie      | [@daratewodros-me](https://github.com/daratewodros-me)                 |
-|   2 | Hanamariam Tarekegn  | [@hanaidar277-rgb](https://github.com/hanaidar277-rgb)                 |
-|   3 | Yonas Fetene         | [@yoniy0941-web](https://github.com/yoniy0941-web)                     |
-|   4 | Eyuab Mekonnen       | [@flashlinkx](https://github.com/flashlinkx)                           |
-|   5 | Rediet Begashaw      | [@redi07-bot](https://github.com/redi07-bot)                           |
-|   6 | Hailemichael Tesfaye | [@hailemichaeltesfsye-hue](https://github.com/hailemichaeltesfsye-hue) |
+| No. | Team Member | GitHub Profile |
+|---:|---|---|
+| 1 | Betelhem Kassie | [@daratewodros-me](https://github.com/daratewodros-me) |
+| 2 | Hanamariam Tarekegn | [@hanaidar277-rgb](https://github.com/hanaidar277-rgb) |
+| 3 | Yonas Fetene | [@yoniy0941-web](https://github.com/yoniy0941-web) |
+| 4 | Eyuab Mekonnen | [@flashlinkx](https://github.com/flashlinkx) |
+| 5 | Rediet Begashaw | [@redi07-bot](https://github.com/redi07-bot) |
+| 6 | Hailemichael Tesfaye | [@hailemichaeltesfsye-hue](https://github.com/hailemichaeltesfsye-hue) |
 
 ## Tools and Technologies
 
-We use the following tools to organize and manage our project work:
+We use the following tools to organize and manage our project:
 
-- **GitHub** — For repository management, version control, and team collaboration.
-- **Markdown** — For creating and maintaining project documentation.
+- **GitHub** — Repository hosting, version control, and team collaboration.
+- **Git** — Tracking changes and managing project contributions.
+- **Markdown** — Writing and maintaining project documentation.
 
 ## Project Status
 
-The project is currently focused on requirements organization and documentation. The team will continue updating this repository as additional project work and documentation are completed.
+The project currently focuses on requirements analysis and documentation for the five user roles. The team will continue updating the repository as more project work and documentation are completed.
 
 ## Course Information
 
-| Detail            | Description                             |
-| ----------------- | --------------------------------------- |
-| **Course Code**   | SEng5331                                |
-| **Course Name**   | Software Engineering Tools and Practice |
-| **Project Title** | Gym Management System                   |
-| **Project Team**  | Team A                                  |
-| **University**    | Wollo University                        |
-| **Department**    | Software Engineering                    |
+| Detail | Description |
+|---|---|
+| **Course Code** | SEng5331 |
+| **Course Name** | Software Engineering Tools and Practice |
+| **Project Title** | Gym Management System |
+| **Project Team** | Team A |
+| **University** | Wollo University |
+| **Department** | Software Engineering |
 
 ---
 
-Thank you for visiting our project repository.
+Thank you for visiting our project repository!
