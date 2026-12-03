@@ -57,9 +57,9 @@ The following table presents the team members, their GitHub profiles, student ID
 | 1 | Eyuab Mekonnen | 0251/17 | [@flashlinkx](https://github.com/flashlinkx) | Team Coordination and Repository Management | [Project Repository](.) |
 | 2 | Yonas Fetene | 0695/17 | [@yoniy0941-web](https://github.com/yoniy0941-web) | Trainer Requirements | [Trainer Requirements](docs/Requirements/Trainer_Requirements.md) |
 | 3 | Hailemichael Tesfaye | 0310/17 | [@hailemichaeltesfsye-hue](https://github.com/hailemichaeltesfsye-hue) | Cashier Requirements | [Cashier Requirements](docs/Requirements/Cashier_Requirements.md) |
-| 4 | Betelhem Kassie | 1048 | [@daratewodros-me](https://github.com/daratewodros-me) | Member Requirements | [Member Requirements](docs/Requirements/Member_Requirments.md) |
-| 5 | Rediet Begashaw | — | [@redi07-bot](https://github.com/redi07-bot) | Receptionist Requirements | [Receptionist Requirements](docs/Requirements/Receptionist_requirements.md) |
-| 6 | Hanamariam Tarekegn | 1431 | [@hanaidar277-rgb](https://github.com/hanaidar277-rgb) | Admin Requirements | [Admin Requirements](docs/Requirements/Admin_requirements.md) |
+| 4 | Betelhem Kassie | 1048/17 | [@daratewodros-me](https://github.com/daratewodros-me) | Member Requirements | [Member Requirements](docs/Requirements/Member_Requirments.md) |
+| 5 | Rediet Begashaw | 0533/17 | [@redi07-bot](https://github.com/redi07-bot) | Receptionist Requirements | [Receptionist Requirements](docs/Requirements/Receptionist_requirements.md) |
+| 6 | Hanamariam Tarekegn | 1431/17 | [@hanaidar277-rgb](https://github.com/hanaidar277-rgb) | Admin Requirements | [Admin Requirements](docs/Requirements/Admin_requirements.md) |
 
 ## Tools and Technologies
 
