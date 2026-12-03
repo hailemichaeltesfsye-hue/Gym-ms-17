@@ -86,4 +86,4 @@ The project currently focuses on requirements analysis and documentation for the
 
 ---
 
-Thank you for visiting our project repository
+Thank you for visiting our project repository.
