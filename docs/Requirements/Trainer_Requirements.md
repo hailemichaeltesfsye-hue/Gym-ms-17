@@ -6,18 +6,20 @@
 | **Document Scope** | Actor Requirements Specification (ARS) |
 | **Primary Actor** | Trainer (Certified Fitness Instructor & Personal Coach) |
 | **Related Actors** | Gym Member, Cashier, Gym Manager / Admin |
-| **Document Version** | 2.0 |
+| **Document Version** | 2.1 |
 
 ---
 
 ## 1. Actor Description & Operational Context
 
 ### 1.1 Actor Profile
+
 - **Actor Name:** Trainer
 - **Summary:** A certified gym staff member responsible for guiding assigned gym members through safe and effective fitness programs, conducting physical assessments, designing and updating workout and basic nutrition guidelines, managing personal training (PT) and group class schedules, recording session attendance and exercise performance, and tracking member fitness progress.
 - **Operational Environment:** Operates across desktop workstations and mobile/tablet devices on the gym floor, studio spaces, or remote scheduling portals during gym operating hours.
 
 ### 1.2 Role-Based Access Control (RBAC) Matrix
+
 To enforce separation of duties, member privacy, and financial integrity, the Trainer actor operates under strict role boundaries:
 
 | System Resource | Create | Read | Update | Delete | Operational Constraints |
@@ -37,6 +39,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.1 Authentication, Profile & Availability Management
 
 #### FR-T01: Trainer Authentication & Session Security
+
 - **Priority:** High
 - **Description:** The system shall authenticate trainers using unique staff credentials (email/username and password, with optional MFA) and restrict access exclusively to authorized coaching, scheduling, and assigned member modules.
 - **Acceptance Criteria:**
@@ -45,6 +48,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Every login, logout, and failed login attempt is logged with timestamp and device/IP metadata.
 
 #### FR-T02: Manage Trainer Profile, Specialties & Certifications
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers to view and update their public coaching profile (bio, specialties, profile photo) and view certification expiration alerts managed by administration.
 - **Acceptance Criteria:**
@@ -52,6 +56,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Certification records (e.g., CPR/AED, CPT) display expiry warnings at 30 days and 7 days prior to expiration, but cannot be self-approved by the trainer.
 
 #### FR-T03: Manage Working Hours & Booking Availability
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to define recurring weekly working hours, break blocks, and one-off unavailability/leave exceptions used for personal training bookings.
 - **Acceptance Criteria:**
@@ -63,6 +68,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.2 Assigned Member Roster & Fitness Assessments
 
 #### FR-T04: View Assigned Members & Training Package Eligibility
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to search and view their assigned personal training clients and class participants, including membership status and remaining PT session credits.
 - **Acceptance Criteria:**
@@ -71,6 +77,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Highlights any declared health waivers, injuries, or medical clearance flags prominently on the member summary.
 
 #### FR-T05: Conduct & Record Physical Fitness Assessments
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to record structured baseline and periodic fitness assessments for assigned members (e.g., height, weight, body fat %, resting heart rate, strength/cardio benchmarks, mobility notes, and goal targets).
 - **Acceptance Criteria:**
@@ -79,6 +86,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Supports attaching assessment timestamps and trainer attribution automatically.
 
 #### FR-T06: Track Member Progress & Historical Trends
+
 - **Priority:** Medium
 - **Description:** The system shall provide a chronological comparison view of a member's past fitness assessments, body measurements, and workout adherence metrics.
 - **Acceptance Criteria:**
@@ -90,6 +98,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.3 Workout & Nutrition Plan Management
 
 #### FR-T07: Create & Customize Workout Plans
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to build structured workout plans from an exercise library or custom exercises, specifying days/splits, target muscle groups, sets, reps, load/intensity, rest intervals, and coaching cues.
 - **Acceptance Criteria:**
@@ -97,6 +106,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Validates that every exercise entry includes at least target sets/duration and execution instructions.
 
 #### FR-T08: Assign & Update Member Workout Routines
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to assign a workout plan to an assigned member with effective start/end dates and adjust exercise parameters as the member progresses.
 - **Acceptance Criteria:**
@@ -104,6 +114,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Updates made to an assigned plan version immediately reflect in the member's portal without mutating historical logged workouts.
 
 #### FR-T09: Create & Assign Basic Nutrition / Meal Guidelines
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers to record non-medical nutrition guidelines (daily calorie targets, macronutrient split, hydration goals, and general meal suggestions) tailored to a member's fitness goal.
 - **Acceptance Criteria:**
@@ -115,6 +126,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.4 Personal Training (PT) & Group Class Scheduling
 
 #### FR-T10: View Trainer Schedule & Daily Calendar
+
 - **Priority:** High
 - **Description:** The system shall provide daily, weekly, and monthly calendar views showing all scheduled personal training sessions, assigned group classes, and blocked availability periods.
 - **Acceptance Criteria:**
@@ -122,6 +134,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Loads current-week schedule data within 2 seconds.
 
 #### FR-T11: Schedule, Reschedule & Cancel Personal Training Sessions
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to book, reschedule, or cancel 1-on-1 or small-group personal training sessions with eligible assigned members.
 - **Acceptance Criteria:**
@@ -130,6 +143,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Cancellation within the gym's late-cancellation window prompts confirmation and applies the configured session-credit deduction rule.
 
 #### FR-T12: View & Manage Group Class Roster & Waitlist
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers assigned to a group class to inspect the enrolled participant list, room capacity, and active waitlist prior to and during class.
 - **Acceptance Criteria:**
@@ -141,6 +155,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.5 Session Attendance, Workout Logging & Feedback
 
 #### FR-T13: Mark Member Session & Class Attendance
+
 - **Priority:** High
 - **Description:** The system shall allow trainers to mark attendance for scheduled PT sessions (`Present / Completed`, `No-Show`, `Cancelled`) and group class participants (`Checked-In`, `Absent`).
 - **Acceptance Criteria:**
@@ -148,6 +163,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Requires a reason note when cancelling a session on the trainer's side.
 
 #### FR-T14: Log In-Session Exercise Performance
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers to record actual sets, reps, weights lifted, durations, and perceived exertion (RPE) completed by a member during a training session.
 - **Acceptance Criteria:**
@@ -155,6 +171,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Automatically flags personal bests (PRs) achieved during the session.
 
 #### FR-T15: Record Post-Session Coaching Notes & Member Feedback
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers to log post-session observations, form corrections, injury precautions, and readiness feedback visible to the member (or marked `Trainer-Internal Only`).
 - **Acceptance Criteria:**
@@ -166,6 +183,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
 ### 2.6 Communication & Reporting
 
 #### FR-T16: Send Training Updates & Session Reminders
+
 - **Priority:** Low
 - **Description:** The system shall trigger notifications to assigned members when a workout plan is updated, a PT session is scheduled/rescheduled/cancelled, or an upcoming session reminder is due.
 - **Acceptance Criteria:**
@@ -173,6 +191,7 @@ To enforce separation of duties, member privacy, and financial integrity, the Tr
   - Logs delivery status of schedule-change notifications.
 
 #### FR-T17: Generate Trainer Session & Utilization Summary
+
 - **Priority:** Medium
 - **Description:** The system shall allow trainers to view and export a summary of their completed PT sessions, no-shows, group classes taught, and active client count over a selected date range.
 - **Acceptance Criteria:**
@@ -192,7 +211,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 | **`TrainingSession`** | `sessionId`, `sessionType` (`PT`/`GroupClass`), `trainerId`, `memberId` (nullable for class), `classId` (nullable), `scheduledStart`, `scheduledEnd`, `capacity`, `status`, `creditDeducted` | `scheduledEnd > scheduledStart`; no overlapping `Scheduled` sessions for the same `trainerId`; `creditDeducted` is idempotent. |
 | **`FitnessAssessment`** | `assessmentId`, `memberId`, `trainerId`, `assessedAt`, `weightKg`, `heightCm`, `bmi`, `bodyFatPct`, `restingHr`, `benchmarksJson`, `notes` | All physical metrics must be positive and within physiological bounds; `bmi` auto-derived. |
 | **`WorkoutPlan`** | `planId`, `memberId`, `trainerId`, `title`, `goal`, `startDate`, `endDate`, `exercisesJson`, `status` (`Draft`/`Active`/`Archived`) | Only one `Active` primary plan per member unless concurrent plans are enabled; archived plans are read-only. |
-| **`SessionAttendanceLog`** | `logId`, `sessionId`, `memberId`, `trainerId`, `attendanceStatus` (`Completed`/`NoShow`/`Cancelled`), `performanceJson`, `sharedNote`, `internalNote`, `recordedAt` | Unique per `(sessionId, memberId)`; locked after payroll/day cutoff unless unlocked by Admin. |
+| **`SessionAttendanceLog`** | `logId`, `sessionId`, `memberId`, `trainerId`, `attendanceStatus` (`Completed`/`NoShow`/`Cancelled`/`CheckedIn`/`Absent`), `performanceJson`, `sharedNote`, `internalNote`, `recordedAt` | Unique per `(sessionId, memberId)`; PT and group-class attendance values must follow the session type; locked after payroll/day cutoff unless unlocked by Admin. |
 
 ---
 
@@ -210,6 +229,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ## 5. Detailed Use Case Specifications
 
 ### UC-T01: Configure Trainer Working Hours & Availability
+
 - **Primary Actor:** Trainer
 - **Trigger:** Trainer sets up weekly shifts or needs to block off time for leave/training.
 - **Preconditions:** Trainer is authenticated with an `Active` staff account.
@@ -225,6 +245,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T02: Review Member Eligibility & Conduct Fitness Assessment
+
 - **Primary Actor:** Trainer
 - **Secondary Actor:** Gym Member
 - **Trigger:** An assigned member begins a new program or arrives for a scheduled progress check-in.
@@ -233,7 +254,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
   1. Trainer opens the member's coaching profile and verifies active membership status, declared health/injury flags, and PT credit eligibility.
   2. Trainer navigates to **Fitness Assessments** and selects **New Assessment**.
   3. Trainer enters measured values (weight, height, body fat %, resting heart rate, strength/cardio test scores) and qualitative posture/mobility notes.
-  4. System validates input bounds, computes derived metrics (e.g., BMI, deltas vs. prior assessment), and saves the timestamped `FitnessAssessment` record.
+  4. System validates input bounds, computes derived metrics (e.g., BMI), and saves the timestamped `FitnessAssessment` record.
 - **Exception Flows:**
   - *E1 (Unresolved Medical/Waiver Flag):* System displays a prominent safety banner indicating missing waiver or medical clearance before proceeding with strenuous baseline testing.
   - *E2 (Invalid Measurement Input):* System highlights out-of-range fields inline and blocks saving until corrected.
@@ -242,6 +263,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T03: Create & Assign Personalized Workout & Nutrition Plan
+
 - **Primary Actor:** Trainer
 - **Secondary Actor:** Gym Member
 - **Trigger:** Trainer completes an assessment or updates an existing client's training cycle.
@@ -257,6 +279,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T04: Schedule, Reschedule, or Cancel Personal Training Session
+
 - **Primary Actor:** Trainer
 - **Secondary Actor:** Gym Member
 - **Trigger:** Member requests a PT appointment or trainer adjusts an upcoming booking.
@@ -275,6 +298,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T05: Conduct Group Class & Record Attendance
+
 - **Primary Actor:** Trainer
 - **Secondary Actor:** Gym Member(s)
 - **Trigger:** Scheduled group fitness class start time arrives.
@@ -292,6 +316,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T06: Log In-Session Performance & Post-Session Feedback
+
 - **Primary Actor:** Trainer
 - **Secondary Actor:** Gym Member
 - **Trigger:** Trainer completes or conducts a 1-on-1 personal training session.
@@ -310,6 +335,7 @@ To ensure clean database design and API consistency, trainer workflows interact 
 ---
 
 ### UC-T07: Review Trainer Session & Utilization Summary
+
 - **Primary Actor:** Trainer
 - **Trigger:** End of week, payroll cutoff, or trainer performance review.
 - **Preconditions:** Trainer is authenticated; historical session records exist.
@@ -318,6 +344,48 @@ To ensure clean database design and API consistency, trainer workflows interact 
   2. System aggregates all PT sessions and group classes conducted by the trainer within the period, grouped by status (`Completed`, `No-Show`, `Cancelled`).
   3. Trainer reviews individual session logs for accuracy and optionally exports the summary as CSV or PDF.
 - **Postconditions:** Trainer has an auditable record of completed coaching activity matching management payroll logs.
+
+---
+
+### UC-T08: Authenticate Trainer & Manage Trainer Profile
+
+- **Primary Actor:** Trainer
+- **Supporting Actor:** Gym Manager / Admin
+- **Trigger:** Trainer logs in for work or needs to review/update their coaching profile.
+- **Preconditions:** Trainer has an existing staff account with an assigned Trainer role.
+- **Main Flow:**
+  1. Trainer opens the trainer portal.
+  2. Trainer enters their registered email/username and password.
+  3. System validates the credentials and checks that the staff account is active.
+  4. System creates an authenticated session and grants access according to the Trainer role.
+  5. Trainer opens **My Profile** to view their profile information, specialties, and certification records.
+  6. Trainer updates permitted profile fields, such as bio, training focus areas, and display photo.
+  7. System validates and saves the permitted changes.
+- **Alternative & Exception Flows:**
+  - *A1 (Invalid Credentials):* System displays a generic authentication error and does not reveal whether the account exists.
+  - *E1 (Inactive Account):* System denies access and advises the trainer to contact the Gym Manager / Admin.
+  - *E2 (Certification Expiration):* System displays the relevant expiration alert; certification approval and verification remain restricted to administration.
+- **Postconditions:** Trainer has an authenticated session and any permitted profile updates are saved and available in the trainer portal.
+
+---
+
+### UC-T09: Review Member Progress & Historical Fitness Trends
+
+- **Primary Actor:** Trainer
+- **Secondary Actor:** Gym Member
+- **Trigger:** Trainer or member requests a progress review or a scheduled fitness check-in takes place.
+- **Preconditions:** Trainer is authenticated; the member is assigned to the trainer; at least one fitness assessment or workout record exists.
+- **Main Flow:**
+  1. Trainer opens the assigned member's coaching profile.
+  2. Trainer selects **Progress & History**.
+  3. System retrieves the member's historical fitness assessments, body measurements, and available workout adherence records.
+  4. Trainer selects a comparison period, such as 30 days, 90 days, 6 months, or 1 year.
+  5. System displays chronological records and calculates changes between baseline, previous, and latest available measurements.
+  6. Trainer reviews the progress information and discusses relevant observations with the member.
+- **Alternative & Exception Flows:**
+  - *A1 (Insufficient Historical Data):* System displays the available assessment and explains that additional records are required for a meaningful comparison.
+  - *E1 (No Access Permission):* System denies access if the member is not assigned to the trainer or the trainer lacks the required authorization.
+- **Postconditions:** Trainer can review the member's recorded progress and use the available history to guide future training plans.
 
 ---
 
@@ -338,12 +406,12 @@ To ensure clean database design and API consistency, trainer workflows interact 
 
 | Requirement ID | Requirement Title | Mapped Use Case(s) | Governing Business Rule(s) |
 | :--- | :--- | :--- | :--- |
-| **FR-T01** | Trainer Authentication & Session Security | UC-T01 | BR-T06 |
-| **FR-T02** | Manage Trainer Profile & Certifications | UC-T01 | BR-T04 |
+| **FR-T01** | Trainer Authentication & Session Security | UC-T08 | — |
+| **FR-T02** | Manage Trainer Profile & Certifications | UC-T08 | BR-T04 |
 | **FR-T03** | Manage Working Hours & Availability | UC-T01 | BR-T02 |
 | **FR-T04** | View Assigned Members & Eligibility | UC-T02, UC-T04 | BR-T01, BR-T04, BR-T06 |
 | **FR-T05** | Conduct & Record Fitness Assessments | UC-T02 | BR-T04, BR-T05 |
-| **FR-T06** | Track Member Progress & Trends | UC-T02 | BR-T05 |
+| **FR-T06** | Track Member Progress & Trends | UC-T09 | BR-T05 |
 | **FR-T07** | Create & Customize Workout Plans | UC-T03 | BR-T04 |
 | **FR-T08** | Assign & Update Member Workout Routines | UC-T03 | BR-T04, BR-T05 |
 | **FR-T09** | Create & Assign Basic Nutrition Guidelines | UC-T03 | BR-T04 |
@@ -355,3 +423,5 @@ To ensure clean database design and API consistency, trainer workflows interact 
 | **FR-T15** | Record Coaching Notes & Member Feedback | UC-T06 | BR-T05 |
 | **FR-T16** | Send Training Updates & Reminders | UC-T03, UC-T04 | — |
 | **FR-T17** | Generate Trainer Session & Utilization Summary | UC-T07 | BR-T03, BR-T05, BR-T06 |
+
+---
